@@ -1,6 +1,4 @@
-frontend/
-├── package.json
-├── package-lock.json
-├── src/
-├── public/
-└── ...
+package.json
+src/
+public/
+...
